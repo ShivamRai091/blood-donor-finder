@@ -1,0 +1,50 @@
+/* Milestone 2B: isolated admin analytics page (no external chart library). */
+.analytics-page{background:#f5f7fa;color:#202b3b}
+.analytics-eyebrow{font-size:.72rem;letter-spacing:.13em;font-weight:800;color:#af3e4b}
+.analytics-label{font-size:.73rem;font-weight:800;letter-spacing:.08em;border:1px solid #d9aab1;color:#9b303e;border-radius:999px;padding:.5rem .9rem;background:#fff2f4}
+.analytics-stat,.analytics-panel{background:#fff;border:1px solid #e8ecf2;border-radius:1.15rem;box-shadow:0 9px 25px rgba(33,46,64,.05)}
+.analytics-stat{padding:1.45rem 1.5rem;border-top:4px solid #dc3545}
+.analytics-stat-pending{border-top-color:#d19a31}.analytics-stat-fulfilled{border-top-color:#32806d}.analytics-stat-units{border-top-color:#4672a9}
+.analytics-stat-name{font-size:.89rem;font-weight:650;color:#5e697b}
+.analytics-stat-number{font-size:clamp(2rem,3vw,2.55rem);font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+.analytics-stat-note{font-size:.78rem;color:#687789}
+.analytics-panel{padding:clamp(1.2rem,2.4vw,1.9rem)}
+.analytics-section-head{display:flex;justify-content:space-between;align-items:start;gap:.7rem;margin-bottom:1.75rem}
+.analytics-chip{flex-shrink:0;font-size:.73rem;font-weight:700;color:#69555a;background:#f8edf0;border-radius:999px;padding:.37rem .8rem}
+.analytics-bars{display:grid;gap:1.2rem}
+.analytics-bar-row{display:grid;grid-template-columns:2.5rem minmax(0,1fr) 2rem;gap:.8rem;align-items:center}
+.analytics-group-label{font-weight:750;font-size:.88rem;color:#354256}
+.analytics-track{height:.7rem;border-radius:999px;background:#f0f2f5;overflow:hidden}
+.analytics-fill{height:100%;background:linear-gradient(90deg,#db5c67,#b6273d);border-radius:999px}
+.analytics-bar-value{text-align:right;font-weight:750;font-size:.9rem;font-variant-numeric:tabular-nums}
+.analytics-status-list{margin:0}
+.analytics-status-row{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #f0f2f5;padding:.77rem .1rem}
+.analytics-status-row:last-child{border-bottom:0}
+.analytics-status-row dt{display:flex;align-items:center;gap:.65rem;font-size:.9rem;font-weight:600}
+.analytics-status-row dd{font-weight:800;font-size:1rem;margin:0;font-variant-numeric:tabular-nums}
+.analytics-status-dot{width:.65rem;height:.65rem;border-radius:50%;background:#9aa5b1;display:inline-block}
+.dot-warning{background:#d4a043}.dot-primary{background:#4a80b9}.dot-success{background:#358f6b}.dot-danger{background:#d4505a}.dot-secondary{background:#8b97a6}
+.analytics-month-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(.4rem,1.5vw,1.5rem);align-items:end}
+.analytics-month{display:flex;flex-direction:column;align-items:center;gap:.55rem;min-width:0}
+.analytics-month-count{font-size:.9rem;font-variant-numeric:tabular-nums}
+.analytics-month-track{height:clamp(110px,18vw,180px);background:#f4f5f8;border-radius:.7rem .7rem .35rem .35rem;width:min(100%,75px);display:flex;align-items:end;overflow:hidden}
+.analytics-month-fill{width:100%;background:linear-gradient(0deg,#bd2c41,#e88e98);border-radius:.7rem .7rem 0 0;min-height:0}
+.analytics-month-name{font-size:.8rem;color:#485364;font-weight:700;overflow-wrap:anywhere;text-align:center}
+.analytics-month-sub{font-size:.7rem;color:#737e8a;text-align:center}
+.analytics-footnote{color:#6e7784;font-size:.77rem}
+.analytics-page a:focus-visible,.analytics-page button:focus-visible{outline:3px solid #214985;outline-offset:3px}
+@media (max-width:575px){.analytics-month-grid{gap:.35rem}.analytics-month-name{font-size:.64rem}.analytics-month-sub{font-size:.62rem}.analytics-month-track{height:105px}.analytics-panel{padding:1.1rem}.analytics-section-head{margin-bottom:1.2rem}}
+@media (prefers-reduced-motion:reduce){.analytics-page .card{transition:none}}
+
+/* 2D: compact mobile month labels; full YYYY-MM remains on desktop and in accessible chart labels. */
+.analytics-month-mobile{display:none}
+@media (max-width:575px){.analytics-month-desktop{display:none}.analytics-month-mobile{display:inline}.analytics-month-name{font-size:.75rem}}
+/* Scope donor-home polish to the administrator dashboard only. */
+.admin-home-page .admin-home-donors{overflow:hidden}
+.admin-home-page .admin-home-donors .table{--bs-table-bg:transparent}
+.admin-home-page .admin-home-donors .table>thead th{color:#536173;font-size:.82rem;font-weight:700;white-space:nowrap}
+.admin-home-page .admin-home-donors .table>tbody td{padding-top:1rem;padding-bottom:1rem}
+.admin-home-page .admin-home-donors .table-responsive{overflow-x:auto}
+.admin-home-page .admin-home-donors .blood-badge{font-size:.82rem}
+.admin-home-page .navbar-brand{font-weight:800;letter-spacing:.01em}
+.admin-home-page h1{color:#202b3b}

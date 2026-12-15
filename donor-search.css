@@ -1,0 +1,16 @@
+/* Milestone 3B: scoped donor discovery layout; no effect on other site pages. */
+.donor-search-page { background:#f5f7fa; color:#263448; }
+.donor-search-kicker { color:#a63c4a; letter-spacing:.14em; font-size:.73rem; font-weight:800; }
+.donor-search-page h1 { color:#263448; }
+.donor-search-filter-card,.donor-result-card { border:1px solid #e9edf2 !important; box-shadow:0 7px 22px rgba(33,46,64,.055) !important; }
+.donor-search-filter-card .card-body { padding:clamp(1.1rem,2.5vw,1.8rem) !important; }
+.donor-result-card { transition: box-shadow .15s ease, transform .15s ease; }
+.donor-result-card:hover { transform:translateY(-2px); box-shadow:0 10px 26px rgba(33,46,64,.10) !important; }
+.donor-search-chip { display:inline-flex;align-items:center;justify-content:center;min-width:2.8rem;min-height:2.35rem;padding:.35rem .65rem;border:1px solid #d9aeb6;border-radius:999px;background:#fff;color:#962f42;font-weight:750;text-decoration:none;font-size:.84rem; }
+.donor-search-chip:hover,.donor-search-chip:focus-visible { color:#fff;background:#bb3548;border-color:#bb3548; }
+.donor-search-chip.is-selected { background:#a93145;color:white;border-color:#a93145; }
+.donor-search-page a:focus-visible,.donor-search-page button:focus-visible,.donor-search-page select:focus-visible,.donor-search-page input:focus-visible {outline:3px solid #214985;outline-offset:2px;}
+.donor-result-card .card-title { overflow-wrap:anywhere; }
+.donor-search-page .blood-badge { flex-shrink:0; }
+@media (max-width:575px){.donor-search-page .container{padding-inline:1rem}.donor-search-chip{flex:1 0 19%;}.donor-search-page h1{font-size:1.9rem}.donor-result-card:hover{transform:none}}
+@media (prefers-reduced-motion:reduce){.donor-result-card{transition:none}}

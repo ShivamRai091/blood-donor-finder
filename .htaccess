@@ -1,0 +1,25 @@
+# Shared-hosting hardening (Apache).
+# Mirrors the rules baked into the Dockerfile. Ignored where AllowOverride is off.
+
+Options -Indexes
+DirectoryIndex index.php
+
+# Internal files that must never be served.
+<FilesMatch "^(db\.php|package\.json|wrangler\.jsonc)$">
+    Require all denied
+</FilesMatch>
+
+# Documents, backups, logs and source archives kept in the folder.
+<FilesMatch "\.(sql|bak|md|ini|log|sh|zip|yml|yaml|docx|pdf|mmd)$">
+    Require all denied
+</FilesMatch>
+
+# Application internals: no direct web access.
+<FilesMatch "^\.(?!well-known)">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(lib|tests|migrations|database|BLACK_BOOK_ASSETS)/ - [F,L]
+</IfModule>

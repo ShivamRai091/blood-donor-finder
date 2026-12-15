@@ -1,0 +1,114 @@
+/* =============================================================
+   style.css  -  Blood Donor Finder theme
+   Colors: Red (#dc3545), White (#ffffff), Light Gray (#f4f5f7)
+   ============================================================= */
+
+/* ---------- Global ---------- */
+:root {
+    --bdf-red: #dc3545;
+    --bdf-light-gray: #f4f5f7;
+}
+
+body {
+    background-color: var(--bdf-light-gray);
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+/* ---------- Hero section on the home page ---------- */
+.hero {
+    min-height: 60vh;
+    position: relative;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+        linear-gradient(135deg, #dc3545, #a71d2a);
+}
+
+.hero-text {
+    max-width: 650px;
+}
+
+/* ---------- Navbar ---------- */
+.navbar-brand {
+    letter-spacing: 0.5px;
+}
+
+.navbar .nav-link:hover {
+    text-decoration: underline;
+}
+
+/* ---------- Cards ---------- */
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Blood group badge shown on donor cards */
+.blood-badge {
+    background-color: var(--bdf-red);
+    color: #fff;
+    font-weight: 600;
+    border-radius: 50rem;
+    padding: 0.35rem 0.9rem;
+    display: inline-block;
+}
+
+/* ---------- Buttons ---------- */
+.btn-danger {
+    background-color: var(--bdf-red);
+    border-color: var(--bdf-red);
+}
+
+.btn-danger:hover {
+    background-color: #bb2d3b;
+    border-color: #b02a37;
+}
+
+/* ---------- Forms ---------- */
+.form-card {
+    max-width: 720px;
+    margin: 0 auto;
+    border: 0;
+    border-radius: 1rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--bdf-red);
+    box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.2);
+}
+
+.form-label {
+    font-weight: 600;
+}
+
+/* Small red required star */
+.required-star {
+    color: var(--bdf-red);
+}
+
+/* ---------- Dashboard ---------- */
+.stat-card {
+    border: 0;
+    border-left: 5px solid var(--bdf-red);
+    border-radius: 0.75rem;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    border-top: 1px solid #e0e0e0;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 576px) {
+    .hero {
+        min-height: 50vh;
+    }
+
+    .display-4 {
+        font-size: 2rem;
+    }
+}
